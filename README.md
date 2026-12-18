@@ -296,7 +296,7 @@ Built enterprise add-ons and web portals on top of SAP Business One.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Muneeb759&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=7F5AF0&text_color=c9d1d9&ring_color=7F5AF0" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Muneeb759&show_icons=true&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=7F5AF0&text_color=c9d1d9&ring_color=7F5AF0" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muneeb759&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=c9d1d9" />
 
 <img src="https://streak-stats.demolab.com?user=Muneeb759&hide_border=true&background=0d1117&ring=7F5AF0&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=302b63" />
@@ -309,7 +309,7 @@ Built enterprise add-ons and web portals on top of SAP Business One.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Muneeb759&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=7" />
+<img src="https://raw.githubusercontent.com/Muneeb759/Muneeb759/output/trophies.svg" width="100%" />
 
 </div>
 
@@ -319,7 +319,7 @@ Built enterprise add-ons and web portals on top of SAP Business One.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Muneeb759&bg_color=0d1117&color=A78BFA&line=7F5AF0&point=ffffff&area=true&area_color=6366F1&hide_border=true" width="100%" />
+<img src="https://raw.githubusercontent.com/Muneeb759/Muneeb759/output/activity-graph.svg" width="100%" />
 
 </div>
 
@@ -330,9 +330,9 @@ Built enterprise add-ons and web portals on top of SAP Business One.
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muneeb759/Muneeb759/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Muneeb759/Muneeb759/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/Muneeb759/Muneeb759/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muneeb759/Muneeb759/output/github-contribution-grid-snake-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Muneeb759/Muneeb759/output/github-contribution-grid-snake.svg?v=2" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Muneeb759/Muneeb759/output/github-contribution-grid-snake-dark.svg?v=2" />
 </picture>
 
 </div>
