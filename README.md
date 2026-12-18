@@ -9,7 +9,7 @@
 <br/>
 
 <img src="https://img.shields.io/badge/BS%20Computer%20Science-Dawood%20University%20of%20Engineering%20%26%20Technology-6366F1?style=flat-square&logo=bookstack&logoColor=white" />
-<img src="https://img.shields.io/badge/Class%20of-2026-7F5AF0?style=flat-square&logo=academia&logoColor=white" />
+<img src="https://img.shields.io/badge/Graduated-Nov%202026-7F5AF0?style=flat-square&logo=academia&logoColor=white" />
 <img src="https://img.shields.io/badge/Research-2%20Accepted%20Papers-8B5CF6?style=flat-square&logo=googlescholar&logoColor=white" />
 <img src="https://img.shields.io/badge/Location-Karachi%2C%20Pakistan-4F46E5?style=flat-square&logo=googlemaps&logoColor=white" />
 
@@ -32,7 +32,7 @@
 
 ## About
 
-I am a **Software Developer at gulfHR (HRMS — UAE)** and a final-year **Computer Science** student at Dawood University of Engineering & Technology, working at the intersection of **software engineering** and **applied machine learning**.
+I am a **Software Developer at gulfHR (HRMS — UAE)** and a **Computer Science** graduate of Dawood University of Engineering & Technology (BS, November 2026), working at the intersection of **software engineering** and **applied machine learning**.
 
 I own HRMS features end-to-end — requirements, development, testing, go-live and post-deployment support — for international clients. My recent work includes a **secure, Gemini-powered HR chatbot** where the LLM only classifies intent and never writes SQL: the backend executes allow-listed, parameterized templates bound to the authenticated employee, so every user's data stays isolated server-side.
 
