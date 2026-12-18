@@ -309,7 +309,7 @@ Built enterprise add-ons and web portals on top of SAP Business One.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Muneeb759/Muneeb759/output/trophies.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/Muneeb759/Muneeb759/output/trophies.svg?v=2" width="100%" />
 
 </div>
 
@@ -319,7 +319,7 @@ Built enterprise add-ons and web portals on top of SAP Business One.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Muneeb759/Muneeb759/output/activity-graph.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/Muneeb759/Muneeb759/output/activity-graph.svg?v=2" width="100%" />
 
 </div>
 
