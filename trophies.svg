@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="968" height="150" viewBox="0 0 968 150" font-family="Segoe UI, Ubuntu, sans-serif"><g transform="translate(0,0)">
+<rect x="0.5" y="0.5" width="127" height="149" rx="10" fill="#0d1117" stroke="#302b63"/>
+<g transform="translate(46,18)" fill="#818CF8"><path d="M6 0h24v4h6v8c0 6-4 10-9 11-1 4-4 6-7 7v5h7v5H9v-5h7v-5c-3-1-6-3-7-7C4 22 0 18 0 12V4h6zM4 8v4c0 3 2 6 4 7V8zm28 0h-4v11c2-1 4-4 4-7z"/></g>
+<text x="64" y="82" fill="#818CF8" font-size="18" font-weight="700" text-anchor="middle">AA</text>
+<text x="64" y="108" fill="#c9d1d9" font-size="13" font-weight="600" text-anchor="middle">Commits</text>
+<text x="64" y="128" fill="#8b949e" font-size="12" text-anchor="middle">254</text>
+</g><g transform="translate(140,0)">
+<rect x="0.5" y="0.5" width="127" height="149" rx="10" fill="#0d1117" stroke="#302b63"/>
+<g transform="translate(46,18)" fill="#818CF8"><path d="M6 0h24v4h6v8c0 6-4 10-9 11-1 4-4 6-7 7v5h7v5H9v-5h7v-5c-3-1-6-3-7-7C4 22 0 18 0 12V4h6zM4 8v4c0 3 2 6 4 7V8zm28 0h-4v11c2-1 4-4 4-7z"/></g>
+<text x="64" y="82" fill="#818CF8" font-size="18" font-weight="700" text-anchor="middle">A</text>
+<text x="64" y="108" fill="#c9d1d9" font-size="13" font-weight="600" text-anchor="middle">Contributions</text>
+<text x="64" y="128" fill="#8b949e" font-size="12" text-anchor="middle">262</text>
+</g><g transform="translate(280,0)">
+<rect x="0.5" y="0.5" width="127" height="149" rx="10" fill="#0d1117" stroke="#302b63"/>
+<g transform="translate(46,18)" fill="#818CF8"><path d="M6 0h24v4h6v8c0 6-4 10-9 11-1 4-4 6-7 7v5h7v5H9v-5h7v-5c-3-1-6-3-7-7C4 22 0 18 0 12V4h6zM4 8v4c0 3 2 6 4 7V8zm28 0h-4v11c2-1 4-4 4-7z"/></g>
+<text x="64" y="82" fill="#818CF8" font-size="18" font-weight="700" text-anchor="middle">AA</text>
+<text x="64" y="108" fill="#c9d1d9" font-size="13" font-weight="600" text-anchor="middle">Repositories</text>
+<text x="64" y="128" fill="#8b949e" font-size="12" text-anchor="middle">26</text>
+</g><g transform="translate(420,0)">
+<rect x="0.5" y="0.5" width="127" height="149" rx="10" fill="#0d1117" stroke="#302b63"/>
+<g transform="translate(46,18)" fill="#6366F1"><path d="M6 0h24v4h6v8c0 6-4 10-9 11-1 4-4 6-7 7v5h7v5H9v-5h7v-5c-3-1-6-3-7-7C4 22 0 18 0 12V4h6zM4 8v4c0 3 2 6 4 7V8zm28 0h-4v11c2-1 4-4 4-7z"/></g>
+<text x="64" y="82" fill="#6366F1" font-size="18" font-weight="700" text-anchor="middle">C</text>
+<text x="64" y="108" fill="#c9d1d9" font-size="13" font-weight="600" text-anchor="middle">Stars</text>
+<text x="64" y="128" fill="#8b949e" font-size="12" text-anchor="middle">0</text>
+</g><g transform="translate(560,0)">
+<rect x="0.5" y="0.5" width="127" height="149" rx="10" fill="#0d1117" stroke="#302b63"/>
+<g transform="translate(46,18)" fill="#6366F1"><path d="M6 0h24v4h6v8c0 6-4 10-9 11-1 4-4 6-7 7v5h7v5H9v-5h7v-5c-3-1-6-3-7-7C4 22 0 18 0 12V4h6zM4 8v4c0 3 2 6 4 7V8zm28 0h-4v11c2-1 4-4 4-7z"/></g>
+<text x="64" y="82" fill="#6366F1" font-size="18" font-weight="700" text-anchor="middle">B</text>
+<text x="64" y="108" fill="#c9d1d9" font-size="13" font-weight="600" text-anchor="middle">Followers</text>
+<text x="64" y="128" fill="#8b949e" font-size="12" text-anchor="middle">6</text>
+</g><g transform="translate(700,0)">
+<rect x="0.5" y="0.5" width="127" height="149" rx="10" fill="#0d1117" stroke="#302b63"/>
+<g transform="translate(46,18)" fill="#6366F1"><path d="M6 0h24v4h6v8c0 6-4 10-9 11-1 4-4 6-7 7v5h7v5H9v-5h7v-5c-3-1-6-3-7-7C4 22 0 18 0 12V4h6zM4 8v4c0 3 2 6 4 7V8zm28 0h-4v11c2-1 4-4 4-7z"/></g>
+<text x="64" y="82" fill="#6366F1" font-size="18" font-weight="700" text-anchor="middle">B</text>
+<text x="64" y="108" fill="#c9d1d9" font-size="13" font-weight="600" text-anchor="middle">Pull Requests</text>
+<text x="64" y="128" fill="#8b949e" font-size="12" text-anchor="middle">3</text>
+</g><g transform="translate(840,0)">
+<rect x="0.5" y="0.5" width="127" height="149" rx="10" fill="#0d1117" stroke="#302b63"/>
+<g transform="translate(46,18)" fill="#818CF8"><path d="M6 0h24v4h6v8c0 6-4 10-9 11-1 4-4 6-7 7v5h7v5H9v-5h7v-5c-3-1-6-3-7-7C4 22 0 18 0 12V4h6zM4 8v4c0 3 2 6 4 7V8zm28 0h-4v11c2-1 4-4 4-7z"/></g>
+<text x="64" y="82" fill="#818CF8" font-size="18" font-weight="700" text-anchor="middle">AA</text>
+<text x="64" y="108" fill="#c9d1d9" font-size="13" font-weight="600" text-anchor="middle">Experience</text>
+<text x="64" y="128" fill="#8b949e" font-size="12" text-anchor="middle">4 yrs</text>
+</g></svg>
